@@ -61,10 +61,22 @@ Convert workflow outputs into the final ExTRI2 dataset and apply renormalisation
 ```
 cd scripts/postprocessing/
 python postprocessing.py
+```
 
-cd ../../analysis/
+5) **KnockTF benchmark**
+A standalone package with its own environment; it needs `CollecTRI2.tsv.gz` from the CollecTRI2 Zenodo record in `data/paper_tables/`:
+```
+cd analysis/knocktf_benchmark/
+python -m venv venv
+venv/bin/pip install -r requirements.txt
+venv/bin/python download_inputs.py     # KnockTF files from Zenodo
+venv/bin/python run_all.py             # regulomes, ULM scores, benchmark results and the paired comparisons
+```
+
+6) **Paper analyses, figures and tables**
+```
+cd analysis/
 jupyter nbconvert --to notebook --execute repo_to_paper.ipynb
-
 ```
 
 ## Training the Classifiers
@@ -96,7 +108,10 @@ The final ExTRI2 dataset required training the classifiers and improving the tra
 
 
 ## Analysis
-`analysis/repo_to_paper.ipynb` contains all analysis and figures created for the paper, as well as links to scripts used, divided by each of the paper's sections.
+`analysis/repo_to_paper.ipynb` contains all analysis and figures created for the paper, as well as links to scripts used, divided by each of the paper's sections. It writes the figures to `analysis/figures/` and the Supplementary Excel files to `analysis/supplementary_tables/`.
+- `analysis/curated_comparison.py`: the comparison of ExTRI2 with ExTRI1 and the curated resources in CollecTRI2, called from `repo_to_paper.ipynb`.
+- `analysis/classifiers_comparison.ipynb`: model selection and classifier performance.
+- `analysis/knocktf_benchmark/`: the KnockTF benchmark; run it first (step 5 above), and `repo_to_paper.ipynb` shows its results.
 
 
 ## Repository structure

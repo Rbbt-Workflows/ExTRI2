@@ -1,0 +1,10 @@
+# Python 3.12 (tested with 3.12.15)
+decoupler==1.8.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+pyreadr==0.5.9
+openpyxl==3.1.5
+omnipath==1.0.12
+anndata==0.10.9
+numba==0.60.0

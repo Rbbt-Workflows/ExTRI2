@@ -27,4 +27,4 @@ To reproduce the results:
    - `scripts/preprocessing/get_all_pubtators.sh`
    - `scripts/preprocessing/prepare_pubtator_for_ExTRI2.py`
 3. Run the ExTRI2 workflow and postprocessing as described in the main README.
-4. Final ExTRI2 dataset and training dataset is available via Zenodo: DOI 10.5281/zenodo.19816074
+4. Final ExTRI2 dataset and training dataset is available via Zenodo: DOI 10.5281/zenodo.19816073

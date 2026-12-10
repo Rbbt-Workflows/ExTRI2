@@ -117,6 +117,7 @@ spacy-legacy==3.0.12
 spacy-loggers==1.0.5
 srsly==2.5.2
 stack-data==0.6.3
+statsmodels==0.15.0
 sympy==1.13.1
 thinc==8.2.5
 threadpoolctl==3.6.0

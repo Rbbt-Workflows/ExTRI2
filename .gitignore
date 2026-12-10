@@ -15,9 +15,14 @@ wandb
 __pycache__
 .general_env
 .extri2_venv
+venv
 
 classifiers_training/training_env/
 classifiers_training/pretrained_models/distilbert-base-uncased/
+
+analysis/knocktf_benchmark/data
+analysis/knocktf_benchmark/output
+
 tokenizer.json
 vocab.txt
 
